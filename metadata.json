@@ -1,0 +1,8 @@
+{
+  "name": "Remix ConstructionManager",
+  "description": "Offline-first Sinhala \u0026 English construction project manager for budgets, expenses, 0–100% progress, workers \u0026 wages, material inventory, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
